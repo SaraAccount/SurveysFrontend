@@ -21,10 +21,9 @@ const SurveyCard = ({ survey }) => {
     
       <h3>{subject}</h3>
       <p>Closes: {closeDate.toLocaleDateString()}</p>
-      <p>Participants: {currentParticipants} / {maxPeople}</p>
-
+      
       <div style={{ display: 'flex', gap: '10px', marginTop: 'auto' }}>
-     
+      
         <button 
           onClick={() => navigate(`/survey/${id}/results`)}
           style={{ flex: 1, backgroundColor: '#6c757d', color: 'white', border: 'none', padding: '8px', borderRadius: '4px', cursor: 'pointer' }}
